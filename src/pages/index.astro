@@ -1,0 +1,707 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { Zap } from "lucide-react";
+// import themeColor from "../constant/themeColors/themeColor"
+---
+
+<Layout>
+	<div class="min-h-screen bg-white">
+		<!-- Top nav -->
+		<header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+			<div class="mx-auto max-w-[1180px] px-4">
+				<div class="flex h-[72px] items-center justify-between">
+					<a href="/" class="flex items-center gap-3">
+						<!-- <img
+							src="/digiops-logo.png"
+							alt="DigiOps"
+							class="h-20 w-10"
+						/> -->
+						<div class="leading-tight">
+							<img
+							src="/digiops-logo.png"
+							alt="DigiOps"
+							class="h-35 w-35"
+						/>
+							<!-- <div class="text-[18px] font-extrabold tracking-tight text-slate-900">DigiOps</div> -->
+							<div class="text-[10px] font-semibold tracking-[0.14em] text-slate-400">
+								DIGITAL LENDING PLATFORM
+							</div>
+						</div>
+					</a>
+
+					<nav class="hidden items-center gap-8 text-[13px] font-semibold text-slate-600 md:flex">
+						<a class="hover:text-slate-900" href="#platform">Platform</a>
+						<a class="hover:text-slate-900" href="#los">LOS Engine</a>
+						<a class="hover:text-slate-900" href="#lms">LMS Engine</a>
+						<a class="hover:text-slate-900" href="#features">Features</a>
+						<a class="hover:text-slate-900" href="#industries">Industries</a>
+					</nav>
+
+					<div class="flex items-center gap-3">
+						<a href="#signin" class="hidden text-[13px] font-semibold text-[#259A53] hover:text-[#259A53] sm:inline"
+							>Sign In</a
+						>
+						<a
+							href="#contact"
+							class={`inline-flex h-10 items-center justify-center rounded-xl bg-[#259A53] px-4 text-[13px] font-semibold text-white shadow-[0_16px_40px_rgba(91,69,255,0.25)] hover:bg-[#259A53]`}
+							>Request Demo</a
+						>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<!-- Hero -->
+		<section class="relative overflow-hidden">
+			<div class="pointer-events-none absolute inset-0 bg-[radial-gradient(1200px_600px_at_20%_20%,#DFF3E6,transparent_60%),radial-gradient(900px_500px_at_80%_30%,#F0FAF3,transparent_60%),radial-gradient(800px_500px_at_70%_90%,#D6EFDF,transparent_60%)]"></div>
+			<!-- <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(1200px_600px_at_20%_20%,#EAF7EE,transparent_60%),radial-gradient(900px_500px_at_80%_30%,#F4FBF6,transparent_60%),radial-gradient(800px_500px_at_70%_90%,#E3F3E9,transparent_60%)]"></div> -->
+			<!-- <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(1200px_600px_at_20%_20%,#E8F5DB,transparent_60%),radial-gradient(900px_500px_at_80%_30%,#ffff,transparent_60%),radial-gradient(800px_500px_at_70%_90%,#E8F5DB,transparent_60%)]"></div> -->
+			<div class="mx-auto max-w-[1180px] px-4 pb-16 pt-10 md:pb-24 md:pt-14">
+				<div class="grid items-center gap-10 md:grid-cols-2 md:gap-12">
+					<div class="relative">
+						<div
+							class="inline-flex items-center gap-2 rounded-full border border-[#259A53] bg-white/70 px-4 py-2 text-[11px] font-bold tracking-[0.12em] text-[#259A53] shadow-[0_12px_30px_rgba(15,23,42,0.06)] backdrop-blur"
+						>
+							<span class="h-2 w-2 rounded-full bg-[#259A53]"></span>
+							NEXT-GEN LENDING PLATFORM
+						</div>
+
+						<h1 class="mt-5 text-[44px] font-black leading-[1.05] tracking-[-0.02em] text-slate-900 md:text-[56px]">
+							Transform
+							<span class="bg-gradient-to-r from-[#259A53] via-teal-600 to-[#259A53] bg-clip-text text-transparent"
+								>Digital Lending</span
+							>
+							Operations
+						</h1>
+
+						<p class="mt-5 max-w-[560px] text-[16px] leading-7 text-slate-600 md:text-[17px]">
+							Unified LOS &amp; LMS platform powering intelligent loan origination, management, and closure with
+							AI-driven automation.
+						</p>
+
+						<div class="mt-8 flex flex-wrap items-center gap-3">
+							<a
+								href="#trial"
+								class="inline-flex h-12 items-center justify-center rounded-2xl bg-slate-900 px-6 text-[14px] font-semibold text-white shadow-[0_18px_50px_rgba(15,23,42,0.25)] hover:bg-slate-950"
+							>
+								Start Free Trial
+								<span class="ml-2 text-white/80">→</span>
+							</a>
+							<a
+								href="#demo"
+								class="inline-flex h-12 items-center justify-center rounded-2xl border border-slate-200 bg-white/70 px-6 text-[14px] font-semibold text-slate-800 shadow-[0_12px_40px_rgba(15,23,42,0.06)] hover:bg-white"
+							>
+								<span class="mr-2 inline-flex h-7 w-7 items-center justify-center rounded-full border border-slate-200 bg-white">
+									▶
+								</span>
+								Watch Demo
+							</a>
+						</div>
+
+						<div class="mt-12 grid max-w-[560px] grid-cols-3 gap-6">
+							<div>
+								<div class="text-[28px] font-extrabold text-[#259A53]">500K+</div>
+								<div class="mt-1 text-[10px] font-bold tracking-[0.14em] text-slate-400">LOANS PROCESSED</div>
+							</div>
+							<div>
+								<div class="text-[28px] font-extrabold text-[#259A53]">98%</div>
+								<div class="mt-1 text-[10px] font-bold tracking-[0.14em] text-slate-400">AUTOMATION RATE</div>
+							</div>
+							<div>
+								<div class="text-[28px] font-extrabold text-[#259A53]">24/7</div>
+								<div class="mt-1 text-[10px] font-bold tracking-[0.14em] text-slate-400">REAL-TIME PROCESSING</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="relative">
+						<div class="relative rounded-[28px] bg-white p-4 shadow-[0_30px_80px_rgba(15,23,42,0.18)] ring-1 ring-slate-100">
+							<div class="overflow-hidden rounded-[22px] bg-gradient-to-b from-slate-50 to-white">
+								<img src="/hero-dashboard.svg" alt="Platform dashboard preview" class="h-auto w-full" />
+							</div>
+
+							<!-- Floating chips -->
+							<div class="absolute -right-6 top-6 hidden rounded-2xl bg-white px-4 py-3 shadow-[0_18px_50px_rgba(15,23,42,0.18)] ring-1 ring-slate-100 md:block">
+								<div class="flex items-center gap-3">
+									<Zap className="h-5 w-5 text-yellow-500" />
+
+									<!-- <div class="flex h-10 w-10 items-center justify-center rounded-md bg-emerald-500 text-white">⚡</div> -->
+									<div>
+										<div class="text-[11px] font-semibold text-slate-500">Processing Time</div>
+										<div class="text-[20px] font-extrabold text-slate-900">2.3s</div>
+									</div>
+								</div>
+							</div>
+
+							<div class="absolute -left-10 bottom-8 hidden rounded-2xl bg-white px-4 py-3 shadow-[0_18px_50px_rgba(15,23,42,0.18)] ring-1 ring-slate-100 md:block">
+								<div class="flex items-center gap-3">
+									<div class="flex h-10 w-10 items-center justify-center rounded-md bg-emerald-500 text-white">✓</div>
+									<div>
+										<div class="text-[11px] font-semibold text-slate-500">Loan Approved</div>
+										<div class="text-[18px] font-extrabold text-slate-900">₹2.5M</div>
+										<div class="mt-2 h-1 w-44 overflow-hidden rounded-full bg-slate-100">
+											<div class="h-full w-[78%] bg-emerald-500"></div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Trusted logos -->
+		<section class="border-t border-slate-100 bg-white">
+			<div class="mx-auto max-w-[1180px] px-4 py-10">
+				<div class="text-center text-[11px] font-bold tracking-[0.16em] text-slate-400">
+					TRUSTED BY LEADING FINANCIAL INSTITUTIONS
+				</div>
+				<div class="mt-6 flex flex-wrap items-center justify-center gap-x-14 gap-y-6 opacity-60">
+					<img src="/logos/axis.svg" alt="Axis Bank" class="h-6 w-auto" />
+					<img src="/logos/hdfc.svg" alt="HDFC" class="h-6 w-auto" />
+					<img src="/logos/icici.svg" alt="ICICI" class="h-6 w-auto" />
+					<img src="/logos/kotak.svg" alt="Kotak" class="h-6 w-auto" />
+					<img src="/logos/yes.svg" alt="YES BANK" class="h-6 w-auto" />
+				</div>
+			</div>
+		</section>
+
+		<!-- Platform ecosystem -->
+		<section id="platform" class="scroll-mt-24 bg-slate-50/60">
+			<div class="mx-auto max-w-[1180px] px-4 py-16 md:py-20">
+				<div class="text-center">
+					<div
+						class="mx-auto inline-flex items-center gap-2 rounded-full border border-[#259A53] bg-white px-4 py-2 text-[11px] font-bold tracking-[0.12em] text-[#259A53] shadow-[0_12px_30px_rgba(15,23,42,0.06)]"
+					>
+						<span class="h-2 w-2 rounded-full bg-[#259A53]"></span>
+						PLATFORM ARCHITECTURE
+					</div>
+					<h2 class="mt-5 text-[40px] font-black tracking-[-0.02em] text-slate-900 md:text-[44px]">
+						Complete Lending Ecosystem
+					</h2>
+					<p class="mx-auto mt-3 max-w-[720px] text-[15px] leading-7 text-slate-600">
+						DigiOps unifies loan origination and management into a single intelligent platform with AI-powered
+						decisioning and real-time compliance.
+					</p>
+				</div>
+
+				<div class="mt-10 grid gap-6 md:grid-cols-2">
+					<!-- Card: LOS -->
+					<div
+						id="los"
+						class="scroll-mt-28 rounded-[26px] bg-white p-10 shadow-[0_18px_60px_rgba(15,23,42,0.08)] ring-1 ring-slate-100"
+					>
+						<div class="flex items-start justify-between">
+							<div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#259A53] text-white shadow-[0_16px_40px_rgba(91,69,255,0.25)]">
+								🚀
+							</div>
+							<span class="rounded-full bg-slate-100 px-3 py-1 text-[10px] font-bold tracking-[0.14em] text-slate-500"
+								>LOS</span
+							>
+						</div>
+						<h3 class="mt-7 text-[28px] font-extrabold tracking-[-0.02em] text-slate-900">Loan Origination</h3>
+						<div class="mt-1 text-[14px] font-semibold text-[#259A53]">Intelligent Customer Onboarding</div>
+						<p class="mt-4 text-[14px] leading-7 text-slate-600">
+							AI-powered credit decisioning with automated KYC, risk assessment, and instant approval workflows.
+							Process applications 10x faster with zero manual intervention.
+						</p>
+						<ul class="mt-6 space-y-3 text-[13px] text-slate-600">
+							<li class="flex gap-3">
+								<span class="mt-0.5 text-emerald-500">✓</span>
+								<span>Automated credit scoring &amp; risk analysis</span>
+							</li>
+							<li class="flex gap-3">
+								<span class="mt-0.5 text-emerald-500">✓</span>
+								<span>Real-time compliance &amp; regulatory checks</span>
+							</li>
+							<li class="flex gap-3">
+								<span class="mt-0.5 text-emerald-500">✓</span>
+								<span>Multi-channel customer onboarding</span>
+							</li>
+						</ul>
+						<a href="#los" class="mt-8 inline-flex items-center gap-2 text-[13px] font-bold text-[#259A53] hover:text-[#259A53]">
+							Explore LOS Engine <span>→</span>
+						</a>
+					</div>
+
+					<!-- Card: LMS -->
+					<div
+						id="lms"
+						class="scroll-mt-28 rounded-[26px] bg-white p-10 shadow-[0_18px_60px_rgba(15,23,42,0.08)] ring-1 ring-slate-100"
+					>
+						<div class="flex items-start justify-between">
+							<div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-fuchsia-500 to-[#259A53] text-white shadow-[0_16px_40px_rgba(168,85,247,0.25)]">
+								📈
+							</div>
+							<span class="rounded-full bg-slate-100 px-3 py-1 text-[10px] font-bold tracking-[0.14em] text-slate-500"
+								>LMS</span
+							>
+						</div>
+						<h3 class="mt-7 text-[28px] font-extrabold tracking-[-0.02em] text-slate-900">Loan Management</h3>
+						<div class="mt-1 text-[14px] font-semibold text-[#259A53]">Complete Lifecycle Control</div>
+						<p class="mt-4 text-[14px] leading-7 text-slate-600">
+							End-to-end loan servicing with automated EMI tracking, disbursement management, and real-time
+							portfolio analytics. Full visibility from approval to closure.
+						</p>
+						<ul class="mt-6 space-y-3 text-[13px] text-slate-600">
+							<li class="flex gap-3">
+								<span class="mt-0.5 text-emerald-500">✓</span>
+								<span>Automated disbursement &amp; EMI scheduling</span>
+							</li>
+							<li class="flex gap-3">
+								<span class="mt-0.5 text-emerald-500">✓</span>
+								<span>Real-time portfolio monitoring &amp; alerts</span>
+							</li>
+							<li class="flex gap-3">
+								<span class="mt-0.5 text-emerald-500">✓</span>
+								<span>Integrated accounting &amp; reporting</span>
+							</li>
+						</ul>
+						<a href="#lms" class="mt-8 inline-flex items-center gap-2 text-[13px] font-bold text-[#259A53] hover:text-[#259A53]">
+							Explore LMS Engine <span>→</span>
+						</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Unified architecture -->
+		<section class="bg-white">
+			<div class="mx-auto max-w-[1180px] px-4 py-14 md:py-18">
+				<div class="rounded-[36px] bg-[#0B1220] px-8 py-14 shadow-[0_40px_120px_rgba(15,23,42,0.35)] md:px-14">
+					<div class="grid gap-10 md:grid-cols-2 md:items-center">
+						<div>
+							<h2 class="text-[40px] font-black tracking-[-0.02em] text-white md:text-[46px]">Unified Architecture</h2>
+							<p class="mt-4 max-w-[520px] text-[14px] leading-7 text-slate-200/90">
+								Cloud-native platform with API-first design, microservices architecture, and real-time data synchronization
+								across all modules.
+							</p>
+
+							<div class="mt-10 grid gap-4 sm:grid-cols-2">
+								<div class="rounded-2xl bg-white/8 p-5 ring-1 ring-white/10">
+									<div class="text-[14px] font-extrabold text-white">Cloud-Native</div>
+									<div class="mt-1 text-[12px] text-slate-300/80">Scalable infrastructure with 99.9% uptime</div>
+								</div>
+								<div class="rounded-2xl bg-white/8 p-5 ring-1 ring-white/10">
+									<div class="text-[14px] font-extrabold text-white">API-First</div>
+									<div class="mt-1 text-[12px] text-slate-300/80">Seamless third-party integrations</div>
+								</div>
+								<div class="rounded-2xl bg-white/8 p-5 ring-1 ring-white/10">
+									<div class="text-[14px] font-extrabold text-white">Bank-Grade Security</div>
+									<div class="mt-1 text-[12px] text-slate-300/80">SOC 2, ISO 27001 certified</div>
+								</div>
+								<div class="rounded-2xl bg-white/8 p-5 ring-1 ring-white/10">
+									<div class="text-[14px] font-extrabold text-white">AI-Powered</div>
+									<div class="mt-1 text-[12px] text-slate-300/80">Machine learning decisioning</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="rounded-[26px] bg-white/10 p-7 ring-1 ring-white/10">
+							<div class="text-[18px] font-extrabold text-white">Platform Capabilities</div>
+							<div class="mt-6 space-y-5">
+								<div>
+									<div class="flex items-center justify-between text-[12px] font-semibold text-slate-200/90">
+										<span>Processing Speed</span>
+										<span>10X Faster</span>
+									</div>
+									<div class="mt-2 h-2 overflow-hidden rounded-full bg-white/10">
+										<div class="h-full w-[78%] rounded-full bg-[#259A53]"></div>
+									</div>
+								</div>
+								<div>
+									<div class="flex items-center justify-between text-[12px] font-semibold text-slate-200/90">
+										<span>Automation Rate</span>
+										<span>98%</span>
+									</div>
+									<div class="mt-2 h-2 overflow-hidden rounded-full bg-white/10">
+										<div class="h-full w-[88%] rounded-full bg-fuchsia-500"></div>
+									</div>
+								</div>
+								<div>
+									<div class="flex items-center justify-between text-[12px] font-semibold text-slate-200/90">
+										<span>Compliance Score</span>
+										<span>100%</span>
+									</div>
+									<div class="mt-2 h-2 overflow-hidden rounded-full bg-white/10">
+										<div class="h-full w-[100%] rounded-full bg-emerald-500"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Features -->
+		<section id="features" class="scroll-mt-24 bg-slate-50/60">
+			<div class="mx-auto max-w-[1180px] px-4 py-16 md:py-20">
+				<div class="text-center">
+					<div
+						class="mx-auto inline-flex items-center gap-2 rounded-full border border-[#259A53] bg-white px-4 py-2 text-[11px] font-bold tracking-[0.12em] text-[#259A53] shadow-[0_12px_30px_rgba(15,23,42,0.06)]"
+					>
+						<span class="h-2 w-2 rounded-full bg-[#259A53]"></span>
+						KEY FEATURES
+					</div>
+					<h2 class="mt-5 text-[42px] font-black tracking-[-0.02em] text-slate-900 md:text-[46px]">
+						Built for Modern Lending
+					</h2>
+					<p class="mx-auto mt-3 max-w-[640px] text-[15px] leading-7 text-slate-600">
+						Every feature designed to accelerate loan processing while maintaining compliance and control.
+					</p>
+				</div>
+
+				<div class="mt-10 grid gap-6 md:grid-cols-3">
+					<div class="rounded-[22px] bg-white p-8 shadow-[0_18px_60px_rgba(15,23,42,0.08)] ring-1 ring-slate-100">
+						<div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-slate-50 text-[#259A53]">🧠</div>
+						<h3 class="mt-6 text-[16px] font-extrabold text-slate-900">AI Credit Scoring</h3>
+						<p class="mt-2 text-[13px] leading-6 text-slate-600">
+							Machine learning models analyze 200+ parameters for instant credit decisions with 95% accuracy.
+						</p>
+					</div>
+					<div class="rounded-[22px] bg-white p-8 shadow-[0_18px_60px_rgba(15,23,42,0.08)] ring-1 ring-slate-100">
+						<div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-slate-50 text-[#259A53]">⚡</div>
+						<h3 class="mt-6 text-[16px] font-extrabold text-slate-900">Real-Time Processing</h3>
+						<p class="mt-2 text-[13px] leading-6 text-slate-600">
+							Process loan applications in under 3 seconds with instant approval workflows and notifications.
+						</p>
+					</div>
+					<div class="rounded-[22px] bg-white p-8 shadow-[0_18px_60px_rgba(15,23,42,0.08)] ring-1 ring-slate-100">
+						<div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-600">🛡</div>
+						<h3 class="mt-6 text-[16px] font-extrabold text-slate-900">Compliance Engine</h3>
+						<p class="mt-2 text-[13px] leading-6 text-slate-600">
+							Automated regulatory compliance with real-time monitoring and comprehensive audit trails.
+						</p>
+					</div>
+					<div class="rounded-[22px] bg-white p-8 shadow-[0_18px_60px_rgba(15,23,42,0.08)] ring-1 ring-slate-100">
+						<div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-rose-50 text-rose-600">📊</div>
+						<h3 class="mt-6 text-[16px] font-extrabold text-slate-900">Analytics Dashboard</h3>
+						<p class="mt-2 text-[13px] leading-6 text-slate-600">
+							Real-time portfolio insights with predictive analytics and customizable reporting.
+						</p>
+					</div>
+					<div class="rounded-[22px] bg-white p-8 shadow-[0_18px_60px_rgba(15,23,42,0.08)] ring-1 ring-slate-100">
+						<div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#259A53] text-[#259A53]">📱</div>
+						<h3 class="mt-6 text-[16px] font-extrabold text-slate-900">Omnichannel Access</h3>
+						<p class="mt-2 text-[13px] leading-6 text-slate-600">
+							Seamless experience across web, mobile, and API channels with unified data sync.
+						</p>
+					</div>
+					<div class="rounded-[22px] bg-white p-8 shadow-[0_18px_60px_rgba(15,23,42,0.08)] ring-1 ring-slate-100">
+						<div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-violet-50 text-violet-600">∞</div>
+						<h3 class="mt-6 text-[16px] font-extrabold text-slate-900">Workflow Automation</h3>
+						<p class="mt-2 text-[13px] leading-6 text-slate-600">
+							Configurable workflows with automated routing, approvals, and exception handling.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Industries -->
+		<section id="industries" class="scroll-mt-24 bg-white">
+			<div class="mx-auto max-w-[1180px] px-4 py-16 md:py-18">
+				<div class="text-center">
+					<div
+						class="mx-auto inline-flex items-center gap-2 rounded-full border border-emerald-100 bg-emerald-50 px-4 py-2 text-[11px] font-bold tracking-[0.12em] text-emerald-700"
+					>
+						<span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+						INDUSTRIES WE SERVE
+					</div>
+					<h2 class="mt-5 text-[44px] font-black tracking-[-0.02em] text-slate-900">Lending Across Sectors</h2>
+					<p class="mx-auto mt-3 max-w-[700px] text-[15px] leading-7 text-slate-600">
+						Trusted by banks, NBFCs, and fintechs across diverse industries for digital lending excellence.
+					</p>
+				</div>
+
+				<div class="mt-10 grid gap-5 sm:grid-cols-2 md:grid-cols-4">
+					{[
+						{ icon: '🏛', label: 'Banking & Finance' },
+						{ icon: '💳', label: 'FinTech' },
+						{ icon: '🛍', label: 'Retail & E-Commerce' },
+						{ icon: '🚗', label: 'Auto Finance' },
+						{ icon: '🏠', label: 'Real Estate' },
+						{ icon: '🎓', label: 'Education' },
+						{ icon: '🏥', label: 'Healthcare' },
+						{ icon: '🚀', label: 'Startups & SMEs' }
+					].map((item) => (
+						<div class="rounded-2xl bg-slate-50 px-6 py-7 text-center ring-1 ring-slate-100">
+							<div class="mx-auto flex h-11 w-11 items-center justify-center rounded-2xl bg-white text-[18px] shadow-[0_10px_30px_rgba(15,23,42,0.06)]">
+								{item.icon}
+							</div>
+							<div class="mt-3 text-[12px] font-bold text-slate-700">{item.label}</div>
+						</div>
+					))}
+				</div>
+			</div>
+		</section>
+
+		<!-- CTA band -->
+		<section class="bg-white">
+			<div class="mx-auto max-w-[1180px] px-4 pb-14">
+				<div class="rounded-[36px] bg-gradient-to-br from-[#1D2B64] via-[#5B45FF] to-[#EC4899] px-8 py-14 text-center text-white shadow-[0_40px_120px_rgba(91,69,255,0.35)] md:px-14">
+					<h2 class="text-[40px] font-black tracking-[-0.02em] md:text-[46px]">
+						Ready to Transform Your
+						<br class="hidden sm:block" />
+						Lending Operations?
+					</h2>
+					<p class="mx-auto mt-3 max-w-[640px] text-[14px] leading-7 text-white/90">
+						Join 500+ financial institutions using DigiOps to power their digital lending journey.
+					</p>
+
+					<div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+						<a
+							href="#trial"
+							class="inline-flex h-12 items-center justify-center rounded-2xl bg-white px-6 text-[14px] font-semibold text-slate-900 shadow-[0_18px_50px_rgba(0,0,0,0.18)] hover:bg-white/90"
+						>
+							Start Free Trial <span class="ml-2">→</span>
+						</a>
+						<a
+							href="#contact"
+							class="inline-flex h-12 items-center justify-center rounded-2xl border border-white/30 bg-white/10 px-6 text-[14px] font-semibold text-white hover:bg-white/15"
+						>
+							Schedule Demo
+						</a>
+					</div>
+
+					<div class="mt-10 grid gap-8 border-t border-white/20 pt-10 sm:grid-cols-4">
+						<div>
+							<div class="text-[30px] font-extrabold">500K+</div>
+							<div class="mt-1 text-[10px] font-bold tracking-[0.14em] text-white/80">LOANS PROCESSED</div>
+						</div>
+						<div>
+							<div class="text-[30px] font-extrabold">$10B+</div>
+							<div class="mt-1 text-[10px] font-bold tracking-[0.14em] text-white/80">TOTAL DISBURSED</div>
+						</div>
+						<div>
+							<div class="text-[30px] font-extrabold">99.9%</div>
+							<div class="mt-1 text-[10px] font-bold tracking-[0.14em] text-white/80">PLATFORM UPTIME</div>
+						</div>
+						<div>
+							<div class="text-[30px] font-extrabold">24/7</div>
+							<div class="mt-1 text-[10px] font-bold tracking-[0.14em] text-white/80">SUPPORT AVAILABLE</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Contact -->
+		<section id="contact" class="scroll-mt-24 bg-white">
+			<div class="mx-auto max-w-[1180px] px-4 pb-16">
+				<div class="overflow-hidden rounded-[36px] shadow-[0_40px_120px_rgba(15,23,42,0.14)] ring-1 ring-slate-100">
+					<div class="grid md:grid-cols-2">
+						<div class="bg-[#0B1220] p-10 text-white md:p-12">
+							<h3 class="text-[34px] font-black leading-[1.05] tracking-[-0.02em]">
+								Let's Talk About
+								<br />
+								Your Lending
+								<br />
+								Needs
+							</h3>
+							<p class="mt-5 max-w-[360px] text-[13px] leading-7 text-slate-200/90">
+								Our lending experts will help you build the perfect digital lending solution for your institution.
+							</p>
+
+							<div class="mt-10 space-y-5 text-[13px] text-slate-200/90">
+								<div class="flex items-start gap-3">
+									<div class="mt-0.5 flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 ring-1 ring-white/10">✉</div>
+									<div>
+										<div class="font-extrabold text-white">Email Us</div>
+										<div class="mt-1 text-white/80">contact@digiops.com</div>
+									</div>
+								</div>
+								<div class="flex items-start gap-3">
+									<div class="mt-0.5 flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 ring-1 ring-white/10">☎</div>
+									<div>
+										<div class="font-extrabold text-white">Call Us</div>
+										<div class="mt-1 text-white/80">+91 (800) 123-4567</div>
+									</div>
+								</div>
+								<div class="flex items-start gap-3">
+									<div class="mt-0.5 flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 ring-1 ring-white/10">⌁</div>
+									<div>
+										<div class="font-extrabold text-white">Visit Us</div>
+										<div class="mt-1 text-white/80">Global Operations Center</div>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="bg-white p-10 md:p-12">
+							<form class="grid gap-4" aria-label="Request demo form">
+								<div class="grid gap-4 sm:grid-cols-2">
+									<div>
+										<label for="fullName" class="text-[10px] font-bold tracking-[0.14em] text-slate-400"
+											>FULL NAME *</label
+										>
+										<input
+											id="fullName"
+											name="fullName"
+											class="mt-2 h-11 w-full rounded-xl border border-slate-200 bg-white px-3 text-[13px] text-slate-900 outline-none focus:border-[#259A53] focus:ring-4 focus:ring-[#259A53]"
+											placeholder="John Doe"
+											autocomplete="name"
+											required
+										/>
+									</div>
+									<div>
+										<label for="workEmail" class="text-[10px] font-bold tracking-[0.14em] text-slate-400"
+											>WORK EMAIL *</label
+										>
+										<input
+											id="workEmail"
+											name="workEmail"
+											type="email"
+											class="mt-2 h-11 w-full rounded-xl border border-slate-200 bg-white px-3 text-[13px] text-slate-900 outline-none focus:border-[#259A53] focus:ring-4 focus:ring-[#259A53]"
+											placeholder="john@company.com"
+											autocomplete="email"
+											required
+										/>
+									</div>
+								</div>
+
+								<div class="grid gap-4 sm:grid-cols-2">
+									<div>
+										<label for="companyName" class="text-[10px] font-bold tracking-[0.14em] text-slate-400"
+											>COMPANY NAME *</label
+										>
+										<input
+											id="companyName"
+											name="companyName"
+											class="mt-2 h-11 w-full rounded-xl border border-slate-200 bg-white px-3 text-[13px] text-slate-900 outline-none focus:border-[#259A53] focus:ring-4 focus:ring-[#259A53]"
+											placeholder="Your Company"
+											autocomplete="organization"
+											required
+										/>
+									</div>
+									<div>
+										<label for="phoneNumber" class="text-[10px] font-bold tracking-[0.14em] text-slate-400"
+											>PHONE NUMBER *</label
+										>
+										<input
+											id="phoneNumber"
+											name="phoneNumber"
+											class="mt-2 h-11 w-full rounded-xl border border-slate-200 bg-white px-3 text-[13px] text-slate-900 outline-none focus:border-[#259A53] focus:ring-4 focus:ring-[#259A53]"
+											placeholder="+91 98765 43210"
+											autocomplete="tel"
+											required
+										/>
+									</div>
+								</div>
+
+								<div>
+									<label for="institutionType" class="text-[10px] font-bold tracking-[0.14em] text-slate-400"
+										>INSTITUTION TYPE *</label
+									>
+									<select
+										id="institutionType"
+										name="institutionType"
+										class="mt-2 h-11 w-full rounded-xl border border-slate-200 bg-white px-3 text-[13px] text-slate-900 outline-none focus:border-[#259A53] focus:ring-4 focus:ring-[#259A53]"
+										required
+									>
+										<option value="" selected disabled>Select Type</option>
+										<option>Bank</option>
+										<option>NBFC</option>
+										<option>FinTech</option>
+										<option>Other</option>
+									</select>
+								</div>
+
+								<div>
+									<label for="requirements" class="text-[10px] font-bold tracking-[0.14em] text-slate-400"
+										>YOUR REQUIREMENTS *</label
+									>
+									<textarea
+										id="requirements"
+										name="requirements"
+										class="mt-2 min-h-[110px] w-full resize-none rounded-xl border border-slate-200 bg-white px-3 py-3 text-[13px] text-slate-900 outline-none focus:border-[#259A53] focus:ring-4 focus:ring-[#259A53]"
+										placeholder="Tell us about your lending operations and what you're looking to achieve..."
+										required
+									></textarea>
+								</div>
+
+								<button
+									type="button"
+									class="mt-2 inline-flex h-12 items-center justify-center rounded-2xl bg-gradient-to-r from-[#259A53] to-fuchsia-600 px-6 text-[14px] font-semibold text-white shadow-[0_18px_50px_rgba(91,69,255,0.25)] hover:from-[#259A53] hover:to-fuchsia-700"
+								>
+									Request Demo &amp; Consultation
+								</button>
+
+								<p class="text-center text-[11px] text-slate-400">
+									By submitting this form, you agree to our <a class="underline" href="#privacy">Privacy Policy</a> and
+									<a class="underline" href="#terms">Terms of Service</a>.
+								</p>
+							</form>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Footer -->
+		<footer class="bg-[#0B1220] text-slate-200/90">
+			<div class="mx-auto max-w-[1180px] px-4 py-14">
+				<div class="grid gap-10 md:grid-cols-5">
+					<div class="md:col-span-2">
+						<div class="flex items-center gap-3">
+							<img src="/digiops-logo.png" alt="DigiOps" class="h-10 w-10 rounded-xl" />
+							<div>
+								<div class="text-[18px] font-extrabold text-white">DigiOps</div>
+								<div class="text-[10px] font-semibold tracking-[0.14em] text-slate-400">DIGITAL LENDING PLATFORM</div>
+							</div>
+						</div>
+						<p class="mt-4 max-w-[420px] text-[13px] leading-7 text-slate-200/80">
+							Enterprise-grade digital lending platform powering the future of financial services.
+						</p>
+						<div class="mt-6 flex gap-3 text-[13px] text-white/80">
+							<a href="#in" class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 ring-1 ring-white/10">in</a>
+							<a href="#x" class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 ring-1 ring-white/10">x</a>
+							<a href="#ig" class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 ring-1 ring-white/10">ig</a>
+						</div>
+					</div>
+
+					<div>
+						<div class="text-[12px] font-extrabold text-white">Platform</div>
+						<ul class="mt-4 space-y-2 text-[13px] text-slate-200/80">
+							<li><a class="hover:text-white" href="#los">LOS Engine</a></li>
+							<li><a class="hover:text-white" href="#lms">LMS Engine</a></li>
+							<li><a class="hover:text-white" href="#features">Features</a></li>
+							<li><a class="hover:text-white" href="#pricing">Pricing</a></li>
+						</ul>
+					</div>
+					<div>
+						<div class="text-[12px] font-extrabold text-white">Solutions</div>
+						<ul class="mt-4 space-y-2 text-[13px] text-slate-200/80">
+							<li><a class="hover:text-white" href="#banks">For Banks</a></li>
+							<li><a class="hover:text-white" href="#nbfcs">For NBFCs</a></li>
+							<li><a class="hover:text-white" href="#fintechs">For FinTechs</a></li>
+							<li><a class="hover:text-white" href="#integrations">Integrations</a></li>
+						</ul>
+					</div>
+					<div>
+						<div class="text-[12px] font-extrabold text-white">Resources</div>
+						<ul class="mt-4 space-y-2 text-[13px] text-slate-200/80">
+							<li><a class="hover:text-white" href="#docs">Documentation</a></li>
+							<li><a class="hover:text-white" href="#api">API Reference</a></li>
+							<li><a class="hover:text-white" href="#cases">Case Studies</a></li>
+							<li><a class="hover:text-white" href="#blog">Blog</a></li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="mt-10 border-t border-white/10 pt-8 text-[12px] text-slate-300/70">
+					<div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+						<div>© 2024 DigiOps Global LLP. All rights reserved.</div>
+						<div class="flex flex-wrap gap-6">
+							<a href="#privacy" class="hover:text-white">Privacy Policy</a>
+							<a href="#terms" class="hover:text-white">Terms of Service</a>
+							<a href="#security" class="hover:text-white">Security</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+</Layout>
